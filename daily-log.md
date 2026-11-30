@@ -39,3 +39,29 @@
 - Learn SQL JOIN operations.
 - Connect customers, products, orders, and order_items.
 - Perform multi-table business analysis.
+
+## Day 3 – Advanced SQL Queries & JOIN Analysis
+
+### Topics Learned
+- Practiced INNER JOIN to combine customer and order data.
+- Used GROUP BY with JOIN to calculate total spending per customer.
+- Used SUM() to calculate customer revenue.
+- Used ORDER BY to sort customers based on spending.
+- Learned HAVING to filter grouped results based on aggregate conditions.
+- Used LIMIT to retrieve the top N records.
+- Combined JOIN, GROUP BY, HAVING, ORDER BY and LIMIT in business-oriented SQL queries.
+
+### Practical Queries
+- Calculating total spending per customer.
+- Identifying high-spending customers using HAVING.
+- Finding top customers using ORDER BY DESC and LIMIT.
+- Understanding the difference between WHERE and HAVING.
+
+### Key Learning
+Learned how SQL can transform relational data into meaningful business insights using JOINs, aggregation, filtering, and sorting.
+
+### Next Steps
+- Analyze product sales using multiple JOINs.
+- Calculate product-wise revenue and quantities sold.
+- Continue building SQL foundations for the AI Business Analytics & Decision Support Agent.
+
