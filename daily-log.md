@@ -65,3 +65,20 @@ Learned how SQL can transform relational data into meaningful business insights 
 - Calculate product-wise revenue and quantities sold.
 - Continue building SQL foundations for the AI Business Analytics & Decision Support Agent.
 
+## Day 4 – SQL Learning Progress — JOINs & Business Analysis
+
+**Topics covered:**
+- Practiced INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN.
+- Learned how JOINs combine data from multiple tables using matching keys and the `ON` condition.
+- Practiced joining multiple tables (Customers, Orders, Order_Items and Products).
+- Understood unmatched records and NULL values in different JOIN types.
+- Used JOINs with GROUP BY, HAVING, ORDER BY and LIMIT.
+- Performed product-wise sales quantity and revenue analysis.
+- Used COUNT, COUNT DISTINCT and SUM for business insights.
+- Started learning conditional logic using CASE WHEN.
+
+**Business use cases:** Customer spending analysis, product sales analysis, revenue reporting, identifying customers without orders and classifying business data.
+
+**Tools:** PostgreSQL, pgAdmin 4.
+
+**Project:** AI Business Analytics & Decision Support Agent.
