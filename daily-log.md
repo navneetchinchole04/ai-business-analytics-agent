@@ -75,9 +75,16 @@ Learned how SQL can transform relational data into meaningful business insights 
 - Used JOINs with GROUP BY, HAVING, ORDER BY and LIMIT.
 - Performed product-wise sales quantity and revenue analysis.
 - Used COUNT, COUNT DISTINCT and SUM for business insights.
-- Started learning conditional logic using CASE WHEN.
+- Practiced CASE WHEN for conditional data categorization.
+- Combined CASE WHEN with GROUP BY and COUNT to summarize orders by category.
+- Started learning SQL subqueries using aggregate functions.
 
-**Business use cases:** Customer spending analysis, product sales analysis, revenue reporting, identifying customers without orders and classifying business data.
+**Business use cases:** Customer spending analysis, product sales analysis, revenue reporting, identifying customers without orders, stock categorization and order-value classification.
+
+**Tools:** PostgreSQL, pgAdmin 4.
+
+**Project:** AI Business Analytics & Decision Support Agent.
+
 
 **Tools:** PostgreSQL, pgAdmin 4.
 
